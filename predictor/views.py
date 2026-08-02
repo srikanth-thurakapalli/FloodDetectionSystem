@@ -182,8 +182,8 @@ def home(request):
         prediction="High Flood Risk"
     ).count()
 
-    medium_risk = Prediction.objects.filter(
-        prediction="Medium Flood Risk"
+    moderate_risk = Prediction.objects.filter(
+        prediction="Moderate Flood Risk"
     ).count()
 
     low_risk = Prediction.objects.filter(
@@ -205,7 +205,7 @@ def home(request):
 
             "total_predictions": total_predictions,
             "high_risk": high_risk,
-            "medium_risk": medium_risk,
+            "moderate_risk": moderate_risk,
             "low_risk": low_risk,
 
             "recent_predictions": recent_predictions
